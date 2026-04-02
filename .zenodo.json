@@ -1,0 +1,40 @@
+{
+  "title": "Independent Convergence: Context Entropy Solutions in Solo Research and Production AI Architecture",
+  "description": "Technical note documenting independent architectural convergence between a solo researcher's published entropy measurement framework and Anthropic's internal Claude Code architecture, revealed by the March 31, 2026 source map leak. Four core design patterns — pointer-based persistent memory, autonomous daemon-driven consolidation, skeptical self-verification, and context entropy as a first-class problem — converged independently, with all independent work predating the leak by 1–8 months.",
+  "creators": [
+    {
+      "name": "Vaquez, Anthony",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "context entropy",
+    "AI architecture",
+    "persistent memory",
+    "independent convergence",
+    "language models",
+    "agent architecture",
+    "entropy measurement"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/OSF.IO/T65VS",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.18810911",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.21203/rs.3.rs-8935902/v1",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    }
+  ]
+}
